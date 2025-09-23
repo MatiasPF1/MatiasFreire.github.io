@@ -347,6 +347,15 @@ nav .Right_Nav_Section a:hover {
     background: #0077B5;
 }
 
+/*Github Icon*/
+.icon .fa-brands fa-github {
+    color: #0077B5;
+}
+
+.github:hover {
+    background: #0077B5;
+}
+
 
 /* Media Queries */
 /* Mobile: Max width 600px */
@@ -449,4 +458,5 @@ nav .Right_Nav_Section a:hover {
         height: 300px;
         margin-top: 0;
     }
+
 }
